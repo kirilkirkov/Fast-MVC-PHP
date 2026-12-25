@@ -85,8 +85,9 @@ composer test
 ```
 
 #### Dependencies
-- PHP >=8.1
+- PHP >=8.1 (supported versions: 8.1, 8.2, 8.3, 8.4, 8.5 and 8.6)
 - PDO Extension (MySQL)
+- mbstring Extension
 
 <p>Read more about what php frameworks are</p>
 <a href="https://www.youtube.com/watch?v=EW5UmMeCqtU" target="_blank">
